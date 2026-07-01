@@ -1,0 +1,5 @@
+{
+  "watch": ["src"],
+  "ignore": ["swagger-output.json"],
+  "ext": "js,json"
+}
